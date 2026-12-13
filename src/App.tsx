@@ -1,6 +1,7 @@
 import { Header } from "./components/Header.tsx"
 import { PhotoGrid } from "./components/PhotoGrid.tsx"
 import { Reveal } from "./components/Reveal.tsx"
+import { SpeciesGrid } from "./components/SpeciesGrid.tsx"
 import {
   collectionShots,
   communities,
@@ -71,21 +72,28 @@ export default function App() {
               <p className="kicker on-dark">
                 BICOL RISER Project 5 · Camarines Sur · 2026
               </p>
-              <h1 id="hero-title">GREEN SHIELD</h1>
+              <h1 id="hero-title">VECTRA</h1>
+              <p className="expansion">
+                Vector Ecology, Community Traditions, Research and Applications
+              </p>
               <p className="dek">
-                Transforming Ethnobotanical Knowledge into Plant-Based Mosquito
+                Translating Ethnobotanical Knowledge into Plant-Based Mosquito
                 Control Innovations
               </p>
               <p className="lede">
-                When floodwaters recede along the Bicol River, communities keep
-                looking after one another. The first study asked 300 residents
-                which plants they already use, and it found a shared record —
-                led by citronella and tawa-tawa — now moving into the
-                laboratory.
+                Three hundred residents of Baao, Minalabac, and Canaman named
+                the plants they already trust against mosquitoes and for dengue
+                care. VECTRA is translating that record — 27 species for
+                mosquito control and 13 for traditional dengue care, led by
+                citronella and tawa-tawa — into plant-based innovations now
+                entering the laboratory.
               </p>
               <div className="hero-actions">
                 <a className="btn btn-light" href="#findings">
                   Read the result
+                </a>
+                <a className="btn btn-ghost" href="#plants">
+                  See the plants
                 </a>
                 <a className="btn btn-ghost" href="#communities">
                   See the fieldwork
@@ -204,7 +212,26 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section alt" id="practice" aria-labelledby="practice-title">
+        <section className="section alt" id="plants" aria-labelledby="plants-title">
+          <div className="wrap">
+            <Reveal>
+              <Kicker>Identified species</Kicker>
+              <h2 id="plants-title">
+                The plants the three communities named.
+              </h2>
+              <p className="intro">
+                These are reference photographs of the 33 species in the
+                survey record, published on Wikimedia Commons. Citronella,
+                oregano, tanglad, coconut, and breadnut led the mosquito-control
+                reports. Tawa-tawa and papaya led traditional dengue care. Each
+                card names the photographer and the license.
+              </p>
+            </Reveal>
+            <SpeciesGrid />
+          </div>
+        </section>
+
+        <section className="section" id="practice" aria-labelledby="practice-title">
           <div className="wrap">
             <Reveal>
               <Kicker>How the knowledge is used</Kicker>
@@ -270,7 +297,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section" aria-labelledby="people-title">
+        <section className="section alt" aria-labelledby="people-title">
           <div className="wrap split align-start">
             <Reveal>
               <Kicker>Who holds the knowledge</Kicker>
@@ -299,7 +326,7 @@ export default function App() {
                 already know where mosquitoes gather. They use plants around
                 the home and, for dengue care, decoctions made from species
                 close at hand. That living practice is the starting point for
-                GREEN SHIELD’s innovations.
+                VECTRA’s innovations.
               </p>
             </Reveal>
             <Reveal delay={0.08}>
@@ -328,7 +355,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section alt" id="communities" aria-labelledby="communities-title">
+        <section className="section" id="communities" aria-labelledby="communities-title">
           <div className="wrap">
             <Reveal>
               <Kicker>Three communities, one river</Kicker>
@@ -384,7 +411,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section" id="laboratory" aria-labelledby="lab-title">
+        <section className="section alt" id="laboratory" aria-labelledby="lab-title">
           <div className="wrap">
             <Reveal>
               <Kicker>After the interviews</Kicker>
@@ -394,7 +421,7 @@ export default function App() {
               <p className="intro">
                 On 27 November 2026 the Natural Products Research Center began
                 gathering the plants the survey had prioritized. That step moves
-                GREEN SHIELD from conversation into the Bioassay and Potential
+                VECTRA from conversation into the Bioassay and Potential
                 Drug Screening Research Laboratory, toward repellency tests,
                 larvicidal tests, and phytochemical screening.
               </p>
@@ -406,7 +433,7 @@ export default function App() {
           </div>
         </section>
 
-        <section className="section alt" aria-labelledby="contest-title">
+        <section className="section" aria-labelledby="contest-title">
           <div className="wrap">
             <Reveal>
               <Kicker>Public record</Kicker>
@@ -422,7 +449,7 @@ export default function App() {
                 cited in the study, recorded 2,167 dengue cases from 1 January
                 to 5 September 2026. The World Health Organization estimates
                 that about half the world’s population is at risk of dengue,
-                with 100 to 400 million infections each year. GREEN SHIELD
+                with 100 to 400 million infections each year. VECTRA
                 builds on that shared concern by turning trusted local plants
                 into innovations that can stand with established vector control.
               </p>
@@ -439,7 +466,7 @@ export default function App() {
                 Discovery is complete. The innovations are taking shape.
               </h2>
               <p className="intro on-dark-copy">
-                GREEN SHIELD runs from January 2026 through December 2027 at
+                VECTRA runs from January 2026 through December 2027 at
                 Partido State University, inside BICOL RISER — the Bicol
                 Regional Innovation and Sustainability Empowerment for
                 Resilience consortium. Project 5 develops plant-based mosquito
@@ -539,9 +566,9 @@ export default function App() {
       <footer className="site-footer">
         <div className="wrap footer-grid">
           <div>
-            <p className="kicker on-dark">GREEN SHIELD</p>
+            <p className="kicker on-dark">VECTRA</p>
             <p>
-              Transforming ethnobotanical knowledge into plant-based mosquito
+              Translating ethnobotanical knowledge into plant-based mosquito
               control innovations. A research program of Partido State
               University. The
               ethnobotanical baseline was completed in November 2026. The
@@ -562,6 +589,8 @@ export default function App() {
             <p className="kicker on-dark">On this page</p>
             <p>
               <a href="#findings">Findings</a>
+              <br />
+              <a href="#plants">Plants</a>
               <br />
               <a href="#communities">Communities</a>
               <br />

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react"
 
 const links = [
   { href: "#findings", label: "Findings" },
+  { href: "#plants", label: "Plants" },
   { href: "#communities", label: "Communities" },
   { href: "#laboratory", label: "Laboratory" },
   { href: "#pathway", label: "Pathway" },
@@ -25,7 +26,7 @@ export function Header() {
         <a
           className="brand"
           href="#top"
-          aria-label="GREEN SHIELD, Partido State University, Natural Products Research Center"
+          aria-label="VECTRA, Partido State University, Natural Products Research Center"
         >
           <img
             src="/media/logos/psu.png"
@@ -40,7 +41,7 @@ export function Header() {
             height={617}
           />
           <span>
-            <strong>GREEN SHIELD</strong>
+            <strong>VECTRA</strong>
             Partido State University
           </span>
         </a>

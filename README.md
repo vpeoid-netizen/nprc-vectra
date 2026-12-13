@@ -1,6 +1,6 @@
-# GREEN SHIELD
+# VECTRA
 
-Portfolio for GREEN SHIELD: Transforming Ethnobotanical Knowledge into Plant-Based Mosquito Control Innovations.
+Portfolio for VECTRA (Vector Ecology, Community Traditions, Research and Applications): Translating Ethnobotanical Knowledge into Plant-Based Mosquito Control Innovations.
 
 Partido State University · Natural Products Research Center.
 
