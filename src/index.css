@@ -384,40 +384,6 @@ section[id] {
   outline-color: #ffffff;
 }
 
-.hero-figure {
-  margin: 0;
-  position: relative;
-}
-
-.hero-figure img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  border-radius: 14px;
-  box-shadow: var(--shadow);
-}
-
-.hero-figure figcaption {
-  margin: -28px 20px 0;
-  position: relative;
-  background: var(--paper);
-  color: var(--body);
-  border-radius: 12px;
-  padding: 16px 18px;
-  box-shadow: var(--shadow);
-}
-
-.hero-figure strong {
-  display: block;
-  font-family: var(--kicker);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--blue-deep);
-  margin-bottom: 6px;
-}
-
 .metrics {
   list-style: none;
   padding: 0;

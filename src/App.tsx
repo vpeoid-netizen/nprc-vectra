@@ -108,20 +108,6 @@ export default function App() {
                 </a>
               </div>
             </div>
-            <figure className="hero-figure">
-              <img
-                src="/media/plants/01.jpg"
-                alt="A researcher gathers leafy plant material beside a stand of lemongrass during collection for laboratory study."
-                width={1800}
-                height={1199}
-              />
-              <figcaption>
-                <strong>Completed November 2026</strong>
-                Citronella led reports of mosquito control. Tawa-tawa led
-                reports of traditional dengue care. Residents agreed strongly
-                on both.
-              </figcaption>
-            </figure>
           </div>
         </section>
 
