@@ -252,13 +252,39 @@ section[id] {
 }
 
 .hero {
-  background:
-    radial-gradient(880px 420px at 90% -10%, rgba(56, 140, 214, 0.38), transparent 58%),
-    radial-gradient(640px 360px at 0% 100%, rgba(14, 79, 150, 0.45), transparent 60%),
-    var(--navy);
+  position: relative;
+  isolation: isolate;
+  background: var(--navy);
   color: #e8f1fa;
-  padding: 64px 0 72px;
+  padding: 64px 0 108px;
   overflow: clip;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 18% 88%;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(7, 32, 58, 0.22) 0%, transparent 58%),
+    linear-gradient(
+      100deg,
+      rgba(7, 32, 58, 0.86) 0%,
+      rgba(7, 32, 58, 0.68) 28%,
+      rgba(7, 32, 58, 0.3) 54%,
+      rgba(7, 32, 58, 0.12) 100%
+    );
+  pointer-events: none;
 }
 
 .hero h1,
@@ -280,6 +306,8 @@ section[id] {
 }
 
 .hero-grid {
+  position: relative;
+  z-index: 2;
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   gap: 48px;
@@ -880,6 +908,15 @@ h3 {
   .hero-grid,
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero::before {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 32, 58, 0.92) 0%,
+      rgba(7, 32, 58, 0.84) 62%,
+      rgba(7, 32, 58, 0.7) 100%
+    );
   }
 
 }

@@ -67,6 +67,14 @@ export default function App() {
       <Header />
       <main id="top">
         <section className="hero" aria-labelledby="hero-title">
+          <img
+            className="hero-bg"
+            src="/media/hero.jpg"
+            alt="A researcher reaches into a leafy tree during plant collection, with banana plants and open sky behind."
+            width={2000}
+            height={1013}
+            fetchPriority="high"
+          />
           <div className="wrap hero-grid">
             <div className="hero-copy">
               <p className="kicker on-dark">
@@ -106,7 +114,6 @@ export default function App() {
                 alt="A researcher gathers leafy plant material beside a stand of lemongrass during collection for laboratory study."
                 width={1800}
                 height={1199}
-                fetchPriority="high"
               />
               <figcaption>
                 <strong>Completed November 2026</strong>
